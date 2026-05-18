@@ -1,0 +1,11 @@
+{
+  "generated_at_utc": "2026-05-18T16:09:30.657535+00:00",
+  "matplotlib_version": "3.10.8",
+  "networkx_version": "3.6.1",
+  "notebook": "notebooks/dsf_theory_and_examples.ipynb",
+  "numpy_version": "2.3.5",
+  "pandas_version": "2.2.3",
+  "platform": "Linux-4.4.0-x86_64-with-glibc2.41",
+  "python_version": "3.13.5",
+  "sympy_version": "1.14.0"
+}

@@ -1,0 +1,4 @@
+representation,preserves,suppresses,typical ambiguity
+State-space realization,chosen hidden-state coordinates; detailed computational organization,nothing at the chosen coordinate level,many equivalent realizations under coordinate changes
+Dynamical structure function,open-loop dependencies among manifest signals and direct input effects,hidden-state coordinates and hidden-state interconnection details,many DSFs may agree with the same transfer function without side information
+Transfer function,closed-loop input-output behavior,manifest causal decomposition and internal signal routes,"unique behaviorally, structurally weak"

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this executable DSF demo repository, please cite it and the underlying DSF literature."
+title: "Dynamical Structure Functions in Linear Networked Systems: Executable Theory Demo"
+type: software
+authors:
+  - family-names: Perry
+    given-names: Gabriel
+repository-code: "https://github.com/YOUR-ORG/dynamical-structure-functions-demo"
+license: MIT
+version: 0.1.0
+date-released: 2026-05-18
+keywords:
+  - dynamical structure functions
+  - networked systems
+  - control theory
+  - system identification

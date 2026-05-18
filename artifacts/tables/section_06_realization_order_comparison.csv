@@ -1,0 +1,3 @@
+realization,state_order,interpretation
+transfer-minimal,1,Transfer-minimal realization; both outputs read the same latent state.
+manifest-preserving,2,Manifest-preserving realization; y1 and y2 are distinct measured states.

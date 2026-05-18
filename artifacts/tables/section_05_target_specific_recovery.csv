@@ -1,0 +1,3 @@
+construction,G identity verified?,Q support,P support
+target-specific recovered DSF,True,"[(1, 0)]","[(0, 0), (1, 1)]"
+"behavior-only DSF Q=0, P=G",True,[],"[(0, 0), (1, 0), (1, 1)]"

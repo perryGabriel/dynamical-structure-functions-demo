@@ -1,0 +1,3 @@
+quantity,expression,symbolically zero?
+"A11[0, 1] direct manifest coupling y2 → y1",0,True
+"Q[0, 1] DSF manifest edge y2 → y1",c*g/(a*f + a*s + f*s + s**2),False

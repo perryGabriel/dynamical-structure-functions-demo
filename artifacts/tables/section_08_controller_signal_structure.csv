@@ -1,0 +1,4 @@
+statement,content
+Signal-structure constraint,"u1←y2, u2←y3, u3←y1"
+Interpretation,Internal controller communication architecture
+Not equivalent to,A mere sparsity pattern in the final transfer matrix
